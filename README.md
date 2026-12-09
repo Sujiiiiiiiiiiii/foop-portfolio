@@ -51,11 +51,11 @@ The program that almost made me give up is [School Coop Item](https://github.com
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
+---
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** In this topic Java basics, I learned the **FUNDAMENTAL BASICS** not just in Java but also in **Programming** which are **Variables**, **Data Types**, **Format** and **Input**.
+- **What was hard, and what helped:** In this topic, I find myself having a difficult time a bit in [Operators and Type Casting](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/01-Java-Basics/3.%20Operators%20and%20Type%20Casting) because calculation symbols in math and programming is different. Plus and Minus is the same, while Times and Divide is different. Times use **Asterisk** instead of x and divide use **Slash** instead of division symbol and there is also Modulo which uses **Percent** symbol to know the remainder of the two digits divided.
 - **My best program here:** [Samal Day Trip Budget](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/01-Java-Basics/8.%20Samal%20Day%20Trip%20Budget%20(Hard))
 
 ### Topic 2: Control Structures
