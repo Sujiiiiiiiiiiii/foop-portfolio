@@ -1,5 +1,4 @@
 ```text
-
 INPUT:
 
 How many grades will you input? 5
