@@ -66,17 +66,17 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [Grade Classification](03-Methods-and-Arrays)
+- **My best program here:** [Grade Classification](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/03-Methods-and-Arrays/2.%20Grade%20Classification)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [School Coop Item](04-Classes-and-Objects)
+- **My best program here:** [School Coop Item](0https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [School Coop Item](05-Inheritance)
+- **My best program here:** [School Coop Item (Inheritance](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
 
