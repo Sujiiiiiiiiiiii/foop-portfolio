@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **Justin**. I am a Grade 12 Pre-CS student who plans to take BSIT/BSCS in college. I enjoy writing code, loves cooking, playing guitar and most of all, I'm just a chill guy. I want to work related to my study and explore more about Tech.
+Hi! I'm **Justin**. I am a Grade 12 Pre-CS student who plans to take BSIT/BSCS in college. I enjoy writing code, loves cooking, playing guitar and most of all, I'm just a chill guy. I want to work related to my study and explore more about Technology:).
 
 ---
 
@@ -61,7 +61,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **My best program here:** [E-Wallet Program](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
