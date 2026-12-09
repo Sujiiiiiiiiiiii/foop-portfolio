@@ -61,22 +61,22 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [E-Wallet Program](02-Control-Structures)
+- **My best program here:** [E-Wallet Program](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/4.%20E-Wallet%20Program)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **My best program here:** [Grade Classification](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **My best program here:** [School Coop Item](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **My best program here:** [School Coop Item](05-Inheritance)
 
 ---
 
