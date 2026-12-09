@@ -38,14 +38,14 @@ Hi! I'm **Justin**. I am a Grade 12 Pre-CS student who plans to take BSIT/BSCS i
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was like developing games, making applications and develop a device.
+Now, programming for me is the process of creating instructions that a computer can execute to perform a task. Programming involves more than typing, it is also to understand the code with proper syntax.
 
 ### The program I'm proudest of
-...
+The program I'm proudest of is [Grade Classification](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/03-Methods-and-Arrays/2.%20Grade%20Classification) because I learned the deep **Fundamentals** of **Object-Oriented Programming** by learning the **Methods** and **Arrays**.
 
 ### The program that almost made me give up
-...
+The program that almost made me give up is [School Coop Item](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item) because I'm having a hard time to learn the constructor and its purpose like it's confusing at first but with deep understanding and more practice, I finally overcome the struggle and understand it.
 
 ---
 
