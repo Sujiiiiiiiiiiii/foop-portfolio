@@ -51,7 +51,6 @@ The program that almost made me give up is [School Coop Item](https://github.com
 
 ## What I Learned in Each Topic
 
----
 
 ### Topic 1: Java Basics
 - **What I learned:** In this topic Java basics, I learned the **FUNDAMENTAL BASICS** not just in Java but also in **Programming** which are **Variables**, **Data Types**, **Format** and **Input**.
@@ -59,23 +58,23 @@ The program that almost made me give up is [School Coop Item](https://github.com
 - **My best program here:** [Samal Day Trip Budget](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/01-Java-Basics/8.%20Samal%20Day%20Trip%20Budget%20(Hard))
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** In this topic Control Structures, I learned the decision makings, results, cases and loopings which are **If-Else statement**, **Loops**, **Nested Loops** and **Nested Ifs**.
+- **What was hard, and what helped:** This lesson that I witness myself trying to figure things out but difficult is the **Nested Loops:** [Classroom Seat Plan](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/02-Control-Structures/Nested%20Loops%2C%20break%20and%20continue/1.%20Classroom%20Seat%20Plan) because I'm trying where to put the nested loop, the rows and the columns that makes my brain overstimulate.
 - **My best program here:** [E-Wallet Program](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/4.%20E-Wallet%20Program)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** In this tile Methods and Arrays, I learned the **deeper** side of Object-Oriented Programming. **Methods** are used to perform certain actions and **Arrays** are used to store multiple data inside the program.
+- **What was hard, and what helped:** Basically my best program here is also my hardest project in this topic(refer to the best program below) because when I first applied the arrays, I'm confused and the indexing of it. Good thing the project helped me understand when to apply **Arrays** and understand it more.
 - **My best program here:** [Grade Classification](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/03-Methods-and-Arrays/2.%20Grade%20Classification)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I actually learned a lot in this topic to help me proceed to the deeper side of Object-Oriented Programming. **Class** is a blueprint for creating objects.
+- **What was hard, and what helped:** My best project is also my hardest project(refer to the best program below). It really helped me to write less code in Main method.
 - **My best program here:** [School Coop Item](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned here the deeper side of **Class**. It can actually inherit and its super easy by using **extends** and **super**. **Inheritance** is a concept that allows a class to acquire accessible fields and methods from another class. It establishes a relationship between a superclass and a subclass.
+- **What was hard, and what helped:** Still the same below, my best project is also my hardest project. It really helped me when I create another class while at the same time, no need to rewrite the common attributes of that object.
 - **My best program here:** [School Coop Item (Inheritance)](https://github.com/Sujiiiiiiiiiiii/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
@@ -83,10 +82,8 @@ The program that almost made me give up is [School Coop Item](https://github.com
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
+In general, yes! Pre-CS really helped me choose my college course a lot. However, I'm still doubting that maybe programming is not for me because when things get deeper, I stress out and got behind. But in the end, it teaches me that there's no easy in life, I must work hard and learn deeply to achieve and fully understand it. So, yes, Pre-CS really helped me and I'm planning to take it on college while at the same time, I'm still discerning what I really want in my career.
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+My advice to an incoming Grade 11 Pre-CS learner is to advance study the **FUNDAMENTAL BASICS** of programming, stick to one language and understand what programming actually is. Yes, we have AI these times and use it for studying purposes. Don't be blind and dependent to AI, when you ask AI for help, make sure you understand it and prepared for it. Learn and Strive more!
